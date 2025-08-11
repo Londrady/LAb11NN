@@ -1,2 +1,2 @@
 # LAb11NN
-Laboratirio de redes neuronales
+Laboratorio de redes neuronales
